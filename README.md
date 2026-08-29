@@ -1,44 +1,24 @@
-# shop-admin
+# small‑shop‑manage 小卖铺商品管理系统
+> 个人实战项目，针对家庭小卖铺做的商品管理前端页面
 
-This template should help get you started developing with Vue 3 in Vite.
+## 技术栈
+Vue3 + Vite + Element‑Plus
+本地存储：localStorage
 
-## Recommended IDE Setup
+## 项目功能
+1. 管理员登录，支持记住登录状态
+2. 商品信息管理：商品新增、编辑、删除
+3. 库存管理，表格展示全部商品
+4. 数据保存在浏览器本地存储，刷新页面数据不丢失
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 本地如何运行
+```bash
+# 下载代码
+git clone https://github.com/NIYEFA-1/small-shop-manage.git
+cd small-shop-manage
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+# 安装依赖
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+# 启动开发服务
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
